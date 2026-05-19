@@ -8,11 +8,18 @@ GitHub PR(Pull Request) 워크플로우를 처음 배우는 분들을 위한 연
 
 ## PR 방법
 
-1. 이 저장소를 clone 합니다
+1. 이 저장소를 clone 합니다:
+   ```bash
+   git clone https://github.com/heony5308-ux/my-first-pr.git
+   ```
+   ```bash
+   cd my-first-pr
+   ```
 2. 새 브랜치를 만듭니다: `git checkout -b feature/내-변경사항`
-3. 변경사항을 커밋합니다: `git commit -m "설명"`
-4. 브랜치를 push 합니다: `git push origin feature/내-변경사항`
-5. GitHub에서 Pull Request를 엽니다
+3. 변경사항을 스테이징합니다: `git add .`
+4. 변경사항을 커밋합니다: `git commit -m "적절한 설명"`
+5. 브랜치를 push 합니다: `git push origin feature/내-변경사항`
+6. GitHub에서 Pull Request를 엽니다
 
 ## 기여 방법
 
