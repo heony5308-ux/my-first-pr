@@ -1,0 +1,41 @@
+# Windows 시스템 파일
+NTUSER.DAT
+ntuser.dat.*
+*.TM.blf
+*.TMContainer*.regtrans-ms
+ntuser.ini
+desktop.ini
+Thumbs.db
+
+# Windows 개인 폴더
+AppData/
+OneDrive/
+Contacts/
+Downloads/
+Favorites/
+Links/
+Music/
+Videos/
+Searches/
+Saved Games/
+
+# 기타 개인 파일
+*.bin
+*.LOG1
+*.LOG2
+.claude.json
+.claude.json.backup
+.gitconfig
+
+# 심볼릭 링크 (Windows 시스템)
+Application Data
+Cookies
+Local Settings
+My Documents
+NetHood
+PrintHood
+Recent
+SendTo
+Templates
+시작 메뉴
+cd
